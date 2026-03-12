@@ -1,0 +1,1172 @@
+[
+  {
+    "id": 1,
+    "text": "The patient was prescribed Metformin 500mg twice daily for diabetes management.",
+    "entities": [
+      {
+        "start": 27,
+        "end": 36,
+        "label": "DRUG",
+        "text": "Metformin"
+      },
+      {
+        "start": 37,
+        "end": 42,
+        "label": "DOSAGE",
+        "text": "500mg"
+      },
+      {
+        "start": 59,
+        "end": 67,
+        "label": "DISEASE",
+        "text": "diabetes"
+      }
+    ]
+  },
+  {
+    "id": 2,
+    "text": "She complained of severe headache and nausea after taking Ibuprofen.",
+    "entities": [
+      {
+        "start": 25,
+        "end": 33,
+        "label": "SYMPTOM",
+        "text": "headache"
+      },
+      {
+        "start": 38,
+        "end": 44,
+        "label": "SYMPTOM",
+        "text": "nausea"
+      },
+      {
+        "start": 58,
+        "end": 67,
+        "label": "DRUG",
+        "text": "Ibuprofen"
+      }
+    ]
+  },
+  {
+    "id": 3,
+    "text": "Hypertension was diagnosed and Amlodipine 5mg was started.",
+    "entities": [
+      {
+        "start": 0,
+        "end": 12,
+        "label": "DISEASE",
+        "text": "Hypertension"
+      },
+      {
+        "start": 31,
+        "end": 41,
+        "label": "DRUG",
+        "text": "Amlodipine"
+      },
+      {
+        "start": 42,
+        "end": 45,
+        "label": "DOSAGE",
+        "text": "5mg"
+      }
+    ]
+  },
+  {
+    "id": 4,
+    "text": "The doctor noted fever and cough as primary symptoms of pneumonia.",
+    "entities": [
+      {
+        "start": 17,
+        "end": 22,
+        "label": "SYMPTOM",
+        "text": "fever"
+      },
+      {
+        "start": 27,
+        "end": 32,
+        "label": "SYMPTOM",
+        "text": "cough"
+      },
+      {
+        "start": 56,
+        "end": 65,
+        "label": "DISEASE",
+        "text": "pneumonia"
+      }
+    ]
+  },
+  {
+    "id": 5,
+    "text": "Patient has a history of asthma and uses Salbutamol inhaler as needed.",
+    "entities": [
+      {
+        "start": 25,
+        "end": 31,
+        "label": "DISEASE",
+        "text": "asthma"
+      },
+      {
+        "start": 41,
+        "end": 51,
+        "label": "DRUG",
+        "text": "Salbutamol"
+      }
+    ]
+  },
+  {
+    "id": 6,
+    "text": "Amoxicillin 250mg was prescribed for the bacterial infection.",
+    "entities": [
+      {
+        "start": 0,
+        "end": 11,
+        "label": "DRUG",
+        "text": "Amoxicillin"
+      },
+      {
+        "start": 12,
+        "end": 17,
+        "label": "DOSAGE",
+        "text": "250mg"
+      },
+      {
+        "start": 41,
+        "end": 60,
+        "label": "DISEASE",
+        "text": "bacterial infection"
+      }
+    ]
+  },
+  {
+    "id": 7,
+    "text": "Chest pain and shortness of breath were reported during the cardiac evaluation.",
+    "entities": [
+      {
+        "start": 0,
+        "end": 10,
+        "label": "SYMPTOM",
+        "text": "Chest pain"
+      },
+      {
+        "start": 15,
+        "end": 34,
+        "label": "SYMPTOM",
+        "text": "shortness of breath"
+      }
+    ]
+  },
+  {
+    "id": 8,
+    "text": "The patient was diagnosed with Type 2 Diabetes and prescribed Insulin 10 units.",
+    "entities": [
+      {
+        "start": 31,
+        "end": 46,
+        "label": "DISEASE",
+        "text": "Type 2 Diabetes"
+      },
+      {
+        "start": 38,
+        "end": 46,
+        "label": "DISEASE",
+        "text": "Diabetes"
+      },
+      {
+        "start": 62,
+        "end": 69,
+        "label": "DRUG",
+        "text": "Insulin"
+      },
+      {
+        "start": 70,
+        "end": 78,
+        "label": "DOSAGE",
+        "text": "10 units"
+      }
+    ]
+  },
+  {
+    "id": 9,
+    "text": "Fatigue and joint pain are common symptoms of rheumatoid arthritis.",
+    "entities": [
+      {
+        "start": 0,
+        "end": 7,
+        "label": "SYMPTOM",
+        "text": "Fatigue"
+      },
+      {
+        "start": 12,
+        "end": 22,
+        "label": "SYMPTOM",
+        "text": "joint pain"
+      },
+      {
+        "start": 46,
+        "end": 66,
+        "label": "DISEASE",
+        "text": "rheumatoid arthritis"
+      }
+    ]
+  },
+  {
+    "id": 10,
+    "text": "Atorvastatin 20mg was recommended to manage high cholesterol levels.",
+    "entities": [
+      {
+        "start": 0,
+        "end": 12,
+        "label": "DRUG",
+        "text": "Atorvastatin"
+      },
+      {
+        "start": 13,
+        "end": 17,
+        "label": "DOSAGE",
+        "text": "20mg"
+      },
+      {
+        "start": 44,
+        "end": 60,
+        "label": "DISEASE",
+        "text": "high cholesterol"
+      }
+    ]
+  },
+  {
+    "id": 11,
+    "text": "The child was given Paracetamol 250mg syrup for high fever.",
+    "entities": [
+      {
+        "start": 20,
+        "end": 31,
+        "label": "DRUG",
+        "text": "Paracetamol"
+      },
+      {
+        "start": 32,
+        "end": 37,
+        "label": "DOSAGE",
+        "text": "250mg"
+      },
+      {
+        "start": 53,
+        "end": 58,
+        "label": "SYMPTOM",
+        "text": "fever"
+      }
+    ]
+  },
+  {
+    "id": 12,
+    "text": "Migraine episodes were treated with Sumatriptan 50mg tablets.",
+    "entities": [
+      {
+        "start": 0,
+        "end": 8,
+        "label": "DISEASE",
+        "text": "Migraine"
+      },
+      {
+        "start": 36,
+        "end": 47,
+        "label": "DRUG",
+        "text": "Sumatriptan"
+      },
+      {
+        "start": 48,
+        "end": 52,
+        "label": "DOSAGE",
+        "text": "50mg"
+      }
+    ]
+  },
+  {
+    "id": 13,
+    "text": "Omeprazole 20mg was prescribed for acid reflux and stomach ulcer.",
+    "entities": [
+      {
+        "start": 0,
+        "end": 10,
+        "label": "DRUG",
+        "text": "Omeprazole"
+      },
+      {
+        "start": 11,
+        "end": 15,
+        "label": "DOSAGE",
+        "text": "20mg"
+      },
+      {
+        "start": 35,
+        "end": 46,
+        "label": "DISEASE",
+        "text": "acid reflux"
+      },
+      {
+        "start": 51,
+        "end": 64,
+        "label": "DISEASE",
+        "text": "stomach ulcer"
+      }
+    ]
+  },
+  {
+    "id": 14,
+    "text": "Dizziness and blurred vision were observed after the Lisinopril dosage was increased.",
+    "entities": [
+      {
+        "start": 0,
+        "end": 9,
+        "label": "SYMPTOM",
+        "text": "Dizziness"
+      },
+      {
+        "start": 14,
+        "end": 28,
+        "label": "SYMPTOM",
+        "text": "blurred vision"
+      },
+      {
+        "start": 53,
+        "end": 63,
+        "label": "DRUG",
+        "text": "Lisinopril"
+      }
+    ]
+  },
+  {
+    "id": 15,
+    "text": "The patient was admitted with acute kidney injury and given IV fluids.",
+    "entities": [
+      {
+        "start": 30,
+        "end": 49,
+        "label": "DISEASE",
+        "text": "acute kidney injury"
+      },
+      {
+        "start": 60,
+        "end": 69,
+        "label": "DRUG",
+        "text": "IV fluids"
+      }
+    ]
+  },
+  {
+    "id": 16,
+    "text": "Warfarin therapy was initiated for deep vein thrombosis at 5mg daily.",
+    "entities": [
+      {
+        "start": 0,
+        "end": 8,
+        "label": "DRUG",
+        "text": "Warfarin"
+      },
+      {
+        "start": 35,
+        "end": 55,
+        "label": "DISEASE",
+        "text": "deep vein thrombosis"
+      },
+      {
+        "start": 59,
+        "end": 62,
+        "label": "DOSAGE",
+        "text": "5mg"
+      }
+    ]
+  },
+  {
+    "id": 17,
+    "text": "Rash and itching were reported as allergic reactions to Penicillin.",
+    "entities": [
+      {
+        "start": 0,
+        "end": 4,
+        "label": "SYMPTOM",
+        "text": "Rash"
+      },
+      {
+        "start": 9,
+        "end": 16,
+        "label": "SYMPTOM",
+        "text": "itching"
+      },
+      {
+        "start": 34,
+        "end": 52,
+        "label": "SYMPTOM",
+        "text": "allergic reactions"
+      },
+      {
+        "start": 56,
+        "end": 66,
+        "label": "DRUG",
+        "text": "Penicillin"
+      }
+    ]
+  },
+  {
+    "id": 18,
+    "text": "The oncologist prescribed Tamoxifen 20mg for breast cancer treatment.",
+    "entities": [
+      {
+        "start": 26,
+        "end": 35,
+        "label": "DRUG",
+        "text": "Tamoxifen"
+      },
+      {
+        "start": 36,
+        "end": 40,
+        "label": "DOSAGE",
+        "text": "20mg"
+      },
+      {
+        "start": 45,
+        "end": 58,
+        "label": "DISEASE",
+        "text": "breast cancer"
+      }
+    ]
+  },
+  {
+    "id": 19,
+    "text": "Depression and anxiety were treated with Sertraline 50mg once daily.",
+    "entities": [
+      {
+        "start": 0,
+        "end": 10,
+        "label": "DISEASE",
+        "text": "Depression"
+      },
+      {
+        "start": 15,
+        "end": 22,
+        "label": "DISEASE",
+        "text": "anxiety"
+      },
+      {
+        "start": 41,
+        "end": 51,
+        "label": "DRUG",
+        "text": "Sertraline"
+      },
+      {
+        "start": 52,
+        "end": 56,
+        "label": "DOSAGE",
+        "text": "50mg"
+      }
+    ]
+  },
+  {
+    "id": 20,
+    "text": "Hypothyroidism was confirmed and Levothyroxine 50mcg was initiated.",
+    "entities": [
+      {
+        "start": 0,
+        "end": 14,
+        "label": "DISEASE",
+        "text": "Hypothyroidism"
+      },
+      {
+        "start": 33,
+        "end": 46,
+        "label": "DRUG",
+        "text": "Levothyroxine"
+      },
+      {
+        "start": 47,
+        "end": 52,
+        "label": "DOSAGE",
+        "text": "50mcg"
+      }
+    ]
+  },
+  {
+    "id": 21,
+    "text": "The patient presented with vomiting and abdominal pain after food poisoning.",
+    "entities": [
+      {
+        "start": 27,
+        "end": 35,
+        "label": "SYMPTOM",
+        "text": "vomiting"
+      },
+      {
+        "start": 40,
+        "end": 54,
+        "label": "SYMPTOM",
+        "text": "abdominal pain"
+      },
+      {
+        "start": 61,
+        "end": 75,
+        "label": "DISEASE",
+        "text": "food poisoning"
+      }
+    ]
+  },
+  {
+    "id": 22,
+    "text": "Cetirizine 10mg was given for seasonal allergies and runny nose.",
+    "entities": [
+      {
+        "start": 0,
+        "end": 10,
+        "label": "DRUG",
+        "text": "Cetirizine"
+      },
+      {
+        "start": 11,
+        "end": 15,
+        "label": "DOSAGE",
+        "text": "10mg"
+      },
+      {
+        "start": 53,
+        "end": 63,
+        "label": "SYMPTOM",
+        "text": "runny nose"
+      }
+    ]
+  },
+  {
+    "id": 23,
+    "text": "Osteoporosis was diagnosed and Calcium supplements were recommended.",
+    "entities": [
+      {
+        "start": 0,
+        "end": 12,
+        "label": "DISEASE",
+        "text": "Osteoporosis"
+      },
+      {
+        "start": 31,
+        "end": 50,
+        "label": "DRUG",
+        "text": "Calcium supplements"
+      }
+    ]
+  },
+  {
+    "id": 24,
+    "text": "The surgeon noted inflammation around the appendix indicating appendicitis.",
+    "entities": [
+      {
+        "start": 18,
+        "end": 30,
+        "label": "SYMPTOM",
+        "text": "inflammation"
+      },
+      {
+        "start": 62,
+        "end": 74,
+        "label": "DISEASE",
+        "text": "appendicitis"
+      }
+    ]
+  },
+  {
+    "id": 25,
+    "text": "Methotrexate was prescribed for psoriasis at a dose of 15mg weekly.",
+    "entities": [
+      {
+        "start": 0,
+        "end": 12,
+        "label": "DRUG",
+        "text": "Methotrexate"
+      },
+      {
+        "start": 32,
+        "end": 41,
+        "label": "DISEASE",
+        "text": "psoriasis"
+      },
+      {
+        "start": 55,
+        "end": 59,
+        "label": "DOSAGE",
+        "text": "15mg"
+      }
+    ]
+  },
+  {
+    "id": 26,
+    "text": "Drowsiness and dry mouth were side effects noted with Loratadine 10mg.",
+    "entities": [
+      {
+        "start": 0,
+        "end": 10,
+        "label": "SYMPTOM",
+        "text": "Drowsiness"
+      },
+      {
+        "start": 15,
+        "end": 24,
+        "label": "SYMPTOM",
+        "text": "dry mouth"
+      },
+      {
+        "start": 30,
+        "end": 42,
+        "label": "SYMPTOM",
+        "text": "side effects"
+      },
+      {
+        "start": 54,
+        "end": 64,
+        "label": "DRUG",
+        "text": "Loratadine"
+      },
+      {
+        "start": 65,
+        "end": 69,
+        "label": "DOSAGE",
+        "text": "10mg"
+      }
+    ]
+  },
+  {
+    "id": 27,
+    "text": "Chronic obstructive pulmonary disease was managed with Tiotropium inhaler.",
+    "entities": [
+      {
+        "start": 0,
+        "end": 37,
+        "label": "DISEASE",
+        "text": "Chronic obstructive pulmonary disease"
+      },
+      {
+        "start": 55,
+        "end": 65,
+        "label": "DRUG",
+        "text": "Tiotropium"
+      }
+    ]
+  },
+  {
+    "id": 28,
+    "text": "The patient had swollen lymph nodes and was diagnosed with lymphoma.",
+    "entities": [
+      {
+        "start": 16,
+        "end": 35,
+        "label": "SYMPTOM",
+        "text": "swollen lymph nodes"
+      },
+      {
+        "start": 59,
+        "end": 67,
+        "label": "DISEASE",
+        "text": "lymphoma"
+      }
+    ]
+  },
+  {
+    "id": 29,
+    "text": "Azithromycin 500mg was administered for the respiratory tract infection.",
+    "entities": [
+      {
+        "start": 0,
+        "end": 12,
+        "label": "DRUG",
+        "text": "Azithromycin"
+      },
+      {
+        "start": 13,
+        "end": 18,
+        "label": "DOSAGE",
+        "text": "500mg"
+      },
+      {
+        "start": 44,
+        "end": 71,
+        "label": "DISEASE",
+        "text": "respiratory tract infection"
+      }
+    ]
+  },
+  {
+    "id": 30,
+    "text": "Back pain and stiffness are hallmark symptoms of ankylosing spondylitis.",
+    "entities": [
+      {
+        "start": 0,
+        "end": 9,
+        "label": "SYMPTOM",
+        "text": "Back pain"
+      },
+      {
+        "start": 14,
+        "end": 23,
+        "label": "SYMPTOM",
+        "text": "stiffness"
+      },
+      {
+        "start": 49,
+        "end": 71,
+        "label": "DISEASE",
+        "text": "ankylosing spondylitis"
+      }
+    ]
+  },
+  {
+    "id": 31,
+    "text": "Risperidone 2mg was prescribed for schizophrenia management.",
+    "entities": [
+      {
+        "start": 0,
+        "end": 11,
+        "label": "DRUG",
+        "text": "Risperidone"
+      },
+      {
+        "start": 12,
+        "end": 15,
+        "label": "DOSAGE",
+        "text": "2mg"
+      },
+      {
+        "start": 35,
+        "end": 48,
+        "label": "DISEASE",
+        "text": "schizophrenia"
+      }
+    ]
+  },
+  {
+    "id": 32,
+    "text": "The patient reported weight gain and hair loss due to hypothyroidism.",
+    "entities": [
+      {
+        "start": 21,
+        "end": 32,
+        "label": "SYMPTOM",
+        "text": "weight gain"
+      },
+      {
+        "start": 37,
+        "end": 46,
+        "label": "SYMPTOM",
+        "text": "hair loss"
+      },
+      {
+        "start": 54,
+        "end": 68,
+        "label": "DISEASE",
+        "text": "hypothyroidism"
+      }
+    ]
+  },
+  {
+    "id": 33,
+    "text": "Glaucoma was detected and Timolol eye drops were prescribed.",
+    "entities": [
+      {
+        "start": 0,
+        "end": 8,
+        "label": "DISEASE",
+        "text": "Glaucoma"
+      },
+      {
+        "start": 26,
+        "end": 33,
+        "label": "DRUG",
+        "text": "Timolol"
+      }
+    ]
+  },
+  {
+    "id": 34,
+    "text": "Ciprofloxacin 500mg twice daily was given for urinary tract infection.",
+    "entities": [
+      {
+        "start": 0,
+        "end": 13,
+        "label": "DRUG",
+        "text": "Ciprofloxacin"
+      },
+      {
+        "start": 14,
+        "end": 19,
+        "label": "DOSAGE",
+        "text": "500mg"
+      },
+      {
+        "start": 46,
+        "end": 69,
+        "label": "DISEASE",
+        "text": "urinary tract infection"
+      }
+    ]
+  },
+  {
+    "id": 35,
+    "text": "Skin redness and peeling were observed as symptoms of eczema.",
+    "entities": [
+      {
+        "start": 0,
+        "end": 12,
+        "label": "SYMPTOM",
+        "text": "Skin redness"
+      },
+      {
+        "start": 17,
+        "end": 24,
+        "label": "SYMPTOM",
+        "text": "peeling"
+      },
+      {
+        "start": 54,
+        "end": 60,
+        "label": "DISEASE",
+        "text": "eczema"
+      }
+    ]
+  },
+  {
+    "id": 36,
+    "text": "Prednisolone 10mg was prescribed for the autoimmune flare-up.",
+    "entities": [
+      {
+        "start": 0,
+        "end": 12,
+        "label": "DRUG",
+        "text": "Prednisolone"
+      },
+      {
+        "start": 13,
+        "end": 17,
+        "label": "DOSAGE",
+        "text": "10mg"
+      }
+    ]
+  },
+  {
+    "id": 37,
+    "text": "The cardiologist diagnosed atrial fibrillation and started Digoxin therapy.",
+    "entities": [
+      {
+        "start": 27,
+        "end": 46,
+        "label": "DISEASE",
+        "text": "atrial fibrillation"
+      },
+      {
+        "start": 59,
+        "end": 66,
+        "label": "DRUG",
+        "text": "Digoxin"
+      }
+    ]
+  },
+  {
+    "id": 38,
+    "text": "Nausea and vomiting were controlled with Ondansetron 4mg.",
+    "entities": [
+      {
+        "start": 0,
+        "end": 6,
+        "label": "SYMPTOM",
+        "text": "Nausea"
+      },
+      {
+        "start": 11,
+        "end": 19,
+        "label": "SYMPTOM",
+        "text": "vomiting"
+      },
+      {
+        "start": 41,
+        "end": 52,
+        "label": "DRUG",
+        "text": "Ondansetron"
+      },
+      {
+        "start": 53,
+        "end": 56,
+        "label": "DOSAGE",
+        "text": "4mg"
+      }
+    ]
+  },
+  {
+    "id": 39,
+    "text": "Epilepsy was managed with Phenytoin 100mg three times a day.",
+    "entities": [
+      {
+        "start": 0,
+        "end": 8,
+        "label": "DISEASE",
+        "text": "Epilepsy"
+      },
+      {
+        "start": 26,
+        "end": 35,
+        "label": "DRUG",
+        "text": "Phenytoin"
+      },
+      {
+        "start": 36,
+        "end": 41,
+        "label": "DOSAGE",
+        "text": "100mg"
+      }
+    ]
+  },
+  {
+    "id": 40,
+    "text": "The patient had confusion and memory loss consistent with early Alzheimer's disease.",
+    "entities": [
+      {
+        "start": 16,
+        "end": 25,
+        "label": "SYMPTOM",
+        "text": "confusion"
+      },
+      {
+        "start": 30,
+        "end": 41,
+        "label": "SYMPTOM",
+        "text": "memory loss"
+      },
+      {
+        "start": 64,
+        "end": 83,
+        "label": "DISEASE",
+        "text": "Alzheimer's disease"
+      }
+    ]
+  },
+  {
+    "id": 41,
+    "text": "Donepezil 5mg was initiated for cognitive symptoms of dementia.",
+    "entities": [
+      {
+        "start": 0,
+        "end": 9,
+        "label": "DRUG",
+        "text": "Donepezil"
+      },
+      {
+        "start": 10,
+        "end": 13,
+        "label": "DOSAGE",
+        "text": "5mg"
+      },
+      {
+        "start": 54,
+        "end": 62,
+        "label": "DISEASE",
+        "text": "dementia"
+      }
+    ]
+  },
+  {
+    "id": 42,
+    "text": "Muscle cramps and weakness were reported after starting Simvastatin.",
+    "entities": [
+      {
+        "start": 0,
+        "end": 13,
+        "label": "SYMPTOM",
+        "text": "Muscle cramps"
+      },
+      {
+        "start": 18,
+        "end": 26,
+        "label": "SYMPTOM",
+        "text": "weakness"
+      },
+      {
+        "start": 56,
+        "end": 67,
+        "label": "DRUG",
+        "text": "Simvastatin"
+      }
+    ]
+  },
+  {
+    "id": 43,
+    "text": "The child was vaccinated against measles and showed mild fever as a reaction.",
+    "entities": [
+      {
+        "start": 52,
+        "end": 62,
+        "label": "SYMPTOM",
+        "text": "mild fever"
+      },
+      {
+        "start": 57,
+        "end": 62,
+        "label": "SYMPTOM",
+        "text": "fever"
+      }
+    ]
+  },
+  {
+    "id": 44,
+    "text": "Clonazepam 0.5mg was prescribed for panic disorder and anxiety attacks.",
+    "entities": [
+      {
+        "start": 0,
+        "end": 10,
+        "label": "DRUG",
+        "text": "Clonazepam"
+      },
+      {
+        "start": 11,
+        "end": 16,
+        "label": "DOSAGE",
+        "text": "0.5mg"
+      },
+      {
+        "start": 36,
+        "end": 50,
+        "label": "DISEASE",
+        "text": "panic disorder"
+      },
+      {
+        "start": 55,
+        "end": 62,
+        "label": "DISEASE",
+        "text": "anxiety"
+      }
+    ]
+  },
+  {
+    "id": 45,
+    "text": "Polycystic ovary syndrome was diagnosed and Metformin was initiated.",
+    "entities": [
+      {
+        "start": 0,
+        "end": 25,
+        "label": "DISEASE",
+        "text": "Polycystic ovary syndrome"
+      },
+      {
+        "start": 44,
+        "end": 53,
+        "label": "DRUG",
+        "text": "Metformin"
+      }
+    ]
+  },
+  {
+    "id": 46,
+    "text": "The patient had bleeding gums and bruising indicating vitamin K deficiency.",
+    "entities": [
+      {
+        "start": 16,
+        "end": 29,
+        "label": "SYMPTOM",
+        "text": "bleeding gums"
+      },
+      {
+        "start": 34,
+        "end": 42,
+        "label": "SYMPTOM",
+        "text": "bruising"
+      },
+      {
+        "start": 54,
+        "end": 74,
+        "label": "DISEASE",
+        "text": "vitamin K deficiency"
+      }
+    ]
+  },
+  {
+    "id": 47,
+    "text": "Furosemide 40mg was prescribed to manage fluid retention in heart failure.",
+    "entities": [
+      {
+        "start": 0,
+        "end": 10,
+        "label": "DRUG",
+        "text": "Furosemide"
+      },
+      {
+        "start": 11,
+        "end": 15,
+        "label": "DOSAGE",
+        "text": "40mg"
+      },
+      {
+        "start": 60,
+        "end": 73,
+        "label": "DISEASE",
+        "text": "heart failure"
+      }
+    ]
+  },
+  {
+    "id": 48,
+    "text": "Tuberculosis was confirmed and a four-drug regimen including Rifampicin was started.",
+    "entities": [
+      {
+        "start": 0,
+        "end": 12,
+        "label": "DISEASE",
+        "text": "Tuberculosis"
+      },
+      {
+        "start": 61,
+        "end": 71,
+        "label": "DRUG",
+        "text": "Rifampicin"
+      }
+    ]
+  },
+  {
+    "id": 49,
+    "text": "The neurologist noted tremors and rigidity consistent with Parkinson's disease.",
+    "entities": [
+      {
+        "start": 22,
+        "end": 29,
+        "label": "SYMPTOM",
+        "text": "tremors"
+      },
+      {
+        "start": 34,
+        "end": 42,
+        "label": "SYMPTOM",
+        "text": "rigidity"
+      },
+      {
+        "start": 59,
+        "end": 78,
+        "label": "DISEASE",
+        "text": "Parkinson's disease"
+      }
+    ]
+  },
+  {
+    "id": 50,
+    "text": "Levodopa 100mg was initiated for motor symptoms of Parkinson's disease.",
+    "entities": [
+      {
+        "start": 0,
+        "end": 8,
+        "label": "DRUG",
+        "text": "Levodopa"
+      },
+      {
+        "start": 9,
+        "end": 14,
+        "label": "DOSAGE",
+        "text": "100mg"
+      },
+      {
+        "start": 51,
+        "end": 70,
+        "label": "DISEASE",
+        "text": "Parkinson's disease"
+      }
+    ]
+  }
+]
